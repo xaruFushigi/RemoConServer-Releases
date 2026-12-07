@@ -4,6 +4,14 @@
         <title>RemoConServer</title>
         <item>
             <title>1.0.6</title>
+            <pubDate>Mon, 07 Dec 2026 10:39:18 +0000</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/xaruFushigi/RemoConServer-Releases/main/RemoConServer_v1.0.6.pkg" length="19089521" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="s/gs0CDRXn8WOV6/coU3NJAilqTsAHb/CRg0AAGJvcfpVEgKQXGyDLTTTrwgceOsy2EMP0zmnuo9o3qiCgmeAw==" />
+        </item>
+        <item>
+            <title>1.0.6</title>
             <pubDate>Sat, 05 Dec 2026 01:25:45 +0000</pubDate>
             <sparkle:version>4</sparkle:version>
             <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
